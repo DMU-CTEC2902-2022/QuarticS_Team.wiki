@@ -1,4 +1,4 @@
-# This page is more of a timeline of our team's weekly progress
+# This page is a timeline of our team's weekly progress
 
 Week 20: Created the team
 Week 21: Had an online meeting with the module leader.
