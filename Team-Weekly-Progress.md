@@ -7,4 +7,4 @@
 * Week 25: Had our presentation with Usama, where each team member presented their wiki pages, and the analysts showed their documentation. 
 * Week 26: First meeting set for Tuesday 2pm - failed due to extenuating circumstances amongst team members. Communication continued through texting via group chat. Developers planned to meet Friday around 12.  
 * Week 27: Developers carrying on with the code, and analysts finalising their documentation along with attempting to coordinate the developers. In person meeting set for developers at agreed time and place - failed. Meeting rescheduled for Friday. 
-* Week 28: Since we pushed our work in another repo, we fixed that and added the solution to this repository so the developers can carry on with their work. Stephane pushed progressed work through to system. Finalising and presentation to be concluded by Sanad. 
+* Week 28: Since we pushed our work in another repo, we fixed that and added the solution to this repository so the developers can carry on with their work. Stephane pushed progressed work through to system. Finalising and presentation to be concluded by Sanad.
