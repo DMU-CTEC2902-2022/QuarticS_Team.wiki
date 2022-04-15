@@ -5,5 +5,5 @@
 *  Delegating between the developers 
 *  Updating GitHub
 * Creating Documents: Class Diagram, Use Case Diagram, Entity Relationship Diagram, Low-fedility Wireframes.
-4. Weekly progress:
+
 
