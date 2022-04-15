@@ -5,4 +5,4 @@
 * Detect and solve the Errors
 * Following the analysts diagrams 
 * Cooperating with my team members    
-4. Weekly progress:
+
