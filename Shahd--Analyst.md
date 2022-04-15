@@ -5,4 +5,4 @@
 * Allocate and coordinate the developers.
 * Maintain tidiness in GitHub.
 * Producing documents:  Class Diagram, Use Case Diagram, Entity Relationship Diagram, Low-fedility Wireframes.
-4. Weekly progress:
+
